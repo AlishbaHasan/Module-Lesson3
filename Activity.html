@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <title>METHOD</title>
+    </head>
+    <body>
+        <input type="number" id="inputid1">
+        <button onclick="displayMT()">Display Multiplication Table</button>
+        <script>
+            var name="Syeda Alishba Hasan"
+            document.write("Name value is",name,"<br>")
+            document.write("Name value is",name.toUpperCase(),"<br>")
+            document.write("Name value is",name.toLowerCase(),"<br>")
+            document.write("Does the name start with B",name.startsWith("B"),"<br>")
+
+            for(var i = 1; i <=15; i= i+1){
+                document.write("Syeda and Bilal, i;",i,"<br>")
+            }
+            function displayMT(){
+                var num = document.getElementById("inputid1").value;
+               for(var i = 1; i <=10; i= i+1){
+                document.write(num,"X",i,"=",num*i,"<br>")
+            } 
+            }
+        </script>
+    </body>
+</html>
